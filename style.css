@@ -1,15 +1,11 @@
-@font-face {
-    font-family: 'Golden Arrow';
-    src: url('golden-arrow.ttf') format('truetype'),
-         url('golden-arrow.otf') format('opentype');
-    font-weight: normal;
-    font-style: normal;
-}
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
 
 :root {
     --bg-color: #02060c;
     --tron-cyan: #00f0ff;
+    --tron-orange: #ff6c00;
     --neon-glow-cyan: 0 0 10px rgba(0, 240, 255, 0.5), 0 0 20px rgba(0, 240, 255, 0.3);
+    --neon-glow-orange: 0 0 10px rgba(255, 108, 0, 0.5), 0 0 20px rgba(255, 108, 0, 0.3);
 }
 
 * {
@@ -55,10 +51,10 @@ body {
 }
 
 .tron-title {
-    font-family: 'Golden Arrow', 'Courier New', monospace;
-    font-size: 3.5rem;
-    font-weight: 900;
-    letter-spacing: 6px;
+    font-family: 'Black Ops One', sans-serif;
+    font-size: 4rem;
+    font-weight: normal;
+    letter-spacing: 4px;
     color: #fff;
     text-shadow: var(--neon-glow-cyan);
     margin-bottom: 0.5rem;
@@ -70,4 +66,17 @@ body {
     letter-spacing: 4px;
     font-size: 0.9rem;
     opacity: 0.8;
+}
+
+.resume-link {
+    color: var(--tron-orange);
+    letter-spacing: normal;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: text-shadow 0.2s ease;
+    display: inline-block;
+}
+
+.resume-link:hover {
+    text-shadow: var(--neon-glow-orange);
 }
