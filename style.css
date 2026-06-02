@@ -207,11 +207,15 @@ body {
 .game-title-link {
     color: #ffffff;
     text-decoration: none;
-    transition: color 0.2s ease;
+    transition: none;
+}
+
+.game-title-link:visited {
+    color: #ffffff;
 }
 
 .game-title-link:hover {
-    color: var(--accent-blue);
+    color: #ffffff;
 }
 
 .game-role {
