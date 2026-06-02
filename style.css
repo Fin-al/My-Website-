@@ -177,8 +177,8 @@ body {
 }
 
 .game-image-container {
-    width: 240px;
-    height: 160px;
+    width: 250px;
+    height: 200px;
     flex-shrink: 0;
     border-right: 1px solid var(--dark-border);
     background: #000;
